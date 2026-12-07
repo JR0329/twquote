@@ -1,6 +1,6 @@
 {
-  "queried_at": "2026-12-07T10:58:54.191141+08:00",
-  "queried_at_tw": "2026-12-07 10:58:54",
+  "queried_at": "2026-12-07T11:04:00.002727+08:00",
+  "queried_at_tw": "2026-12-07 11:04:00",
   "source": "TWSE MIS realtime endpoint",
   "script_version": 3,
   "requested": 28,
@@ -50,16 +50,16 @@
     {
       "code": "3443",
       "name": "創意",
-      "price": 6560.0,
+      "price": 6625.0,
       "price_source": "bid_ask_mid",
       "prev_close": 6730.0,
       "open": 6355.0,
       "high": 6690.0,
       "low": 6090.0,
-      "change": -170.0,
-      "change_pct": -2.53,
-      "volume": "1839",
-      "quote_time": "10:58:36",
+      "change": -105.0,
+      "change_pct": -1.56,
+      "volume": "1884",
+      "quote_time": "11:02:47",
       "trade_date": "20261207"
     },
     {
@@ -73,23 +73,23 @@
       "low": 710.0,
       "change": -78.0,
       "change_pct": -9.9,
-      "volume": "11654",
-      "quote_time": "10:58:36",
+      "volume": "11676",
+      "quote_time": "11:02:33",
       "trade_date": "20261207"
     },
     {
       "code": "6669",
       "name": "緯穎",
-      "price": 1452.5,
+      "price": 1462.5,
       "price_source": "bid_ask_mid",
       "prev_close": 1550.0,
       "open": 1520.0,
       "high": 1525.0,
       "low": 1410.0,
-      "change": -97.5,
-      "change_pct": -6.29,
-      "volume": "4601",
-      "quote_time": "10:57:57",
+      "change": -87.5,
+      "change_pct": -5.65,
+      "volume": "4709",
+      "quote_time": "11:03:08",
       "trade_date": "20261207"
     }
   ]
