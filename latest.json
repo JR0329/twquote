@@ -1,10 +1,10 @@
 {
-  "queried_at": "2026-12-17T10:45:02.761141+08:00",
-  "queried_at_tw": "2026-12-17 10:45:02",
+  "queried_at": "2026-12-17T10:51:07.833141+08:00",
+  "queried_at_tw": "2026-12-17 10:51:07",
   "source": "TWSE MIS realtime endpoint",
   "script_version": 3,
   "requested": 28,
-  "count": 3,
+  "count": 0,
   "missing": [
     "2330",
     "0050",
@@ -30,53 +30,10 @@
     "3105",
     "2317",
     "2382",
-    "3008"
+    "3008",
+    "3443",
+    "3037",
+    "6669"
   ],
-  "quotes": [
-    {
-      "code": "3443",
-      "name": "創意",
-      "price": 7112.5,
-      "price_source": "bid_ask_mid",
-      "prev_close": 6605.0,
-      "open": 6795.0,
-      "high": 7245.0,
-      "low": 6785.0,
-      "change": 507.5,
-      "change_pct": 7.68,
-      "volume": "2062",
-      "quote_time": "10:44:04",
-      "trade_date": "20261217"
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "price": 656.0,
-      "price_source": "trade",
-      "prev_close": 597.0,
-      "open": 628.0,
-      "high": 656.0,
-      "low": 626.0,
-      "change": 59.0,
-      "change_pct": 9.88,
-      "volume": "24002",
-      "quote_time": "10:44:05",
-      "trade_date": "20261217"
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "price": 1592.5,
-      "price_source": "bid_ask_mid",
-      "prev_close": 1505.0,
-      "open": 1545.0,
-      "high": 1625.0,
-      "low": 1520.0,
-      "change": 87.5,
-      "change_pct": 5.81,
-      "volume": "4928",
-      "quote_time": "10:44:03",
-      "trade_date": "20261217"
-    }
-  ]
+  "quotes": []
 }
