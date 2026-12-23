@@ -1,10 +1,10 @@
 {
-  "queried_at": "2026-12-23T09:49:08.330152+08:00",
-  "queried_at_tw": "2026-12-23 09:49:08",
+  "queried_at": "2026-12-23T09:54:23.082946+08:00",
+  "queried_at_tw": "2026-12-23 09:54:23",
   "source": "TWSE MIS realtime endpoint",
   "script_version": 3,
   "requested": 28,
-  "count": 0,
+  "count": 4,
   "missing": [
     "2330",
     "0050",
@@ -21,7 +21,6 @@
     "1597",
     "2365",
     "2375",
-    "6715",
     "6788",
     "6182",
     "6173",
@@ -30,10 +29,68 @@
     "3105",
     "2317",
     "2382",
-    "3008",
-    "3443",
-    "3037",
-    "6669"
+    "3008"
   ],
-  "quotes": []
+  "quotes": [
+    {
+      "code": "6715",
+      "name": "嘉基",
+      "price": 180.75,
+      "price_source": "bid_ask_mid",
+      "prev_close": 197.0,
+      "open": 193.5,
+      "high": 196.0,
+      "low": 179.5,
+      "change": -16.25,
+      "change_pct": -8.25,
+      "volume": "389",
+      "quote_time": "09:53:54",
+      "trade_date": "20261223"
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "price": 6097.5,
+      "price_source": "bid_ask_mid",
+      "prev_close": 6700.0,
+      "open": 6700.0,
+      "high": 6700.0,
+      "low": 6070.0,
+      "change": -602.5,
+      "change_pct": -8.99,
+      "volume": "1059",
+      "quote_time": "09:53:57",
+      "trade_date": "20261223"
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "price": 542.5,
+      "price_source": "bid_ask_mid",
+      "prev_close": 586.0,
+      "open": 581.0,
+      "high": 590.0,
+      "low": 541.0,
+      "change": -43.5,
+      "change_pct": -7.42,
+      "volume": "14108",
+      "quote_time": "09:53:56",
+      "trade_date": "20261223"
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "price": 1577.5,
+      "price_source": "bid_ask_mid",
+      "prev_close": 1625.0,
+      "open": 1570.0,
+      "high": 1585.0,
+      "low": 1525.0,
+      "change": -47.5,
+      "change_pct": -2.92,
+      "volume": "1137",
+      "quote_time": "09:53:57",
+      "trade_date": "20261223"
+    }
+  ]
 }
