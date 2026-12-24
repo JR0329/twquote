@@ -1,10 +1,10 @@
 {
-  "queried_at": "2026-12-24T11:58:11.500436+08:00",
-  "queried_at_tw": "2026-12-24 11:58:11",
+  "queried_at": "2026-12-24T12:03:15.785548+08:00",
+  "queried_at_tw": "2026-12-24 12:03:15",
   "source": "TWSE MIS realtime endpoint",
   "script_version": 3,
   "requested": 28,
-  "count": 1,
+  "count": 0,
   "missing": [
     "2330",
     "0050",
@@ -21,6 +21,7 @@
     "1597",
     "2365",
     "2375",
+    "6715",
     "6788",
     "6182",
     "6173",
@@ -34,21 +35,5 @@
     "3037",
     "6669"
   ],
-  "quotes": [
-    {
-      "code": "6715",
-      "name": "嘉基",
-      "price": 188.0,
-      "price_source": "bid_ask_mid",
-      "prev_close": 177.5,
-      "open": 177.5,
-      "high": 190.0,
-      "low": 175.5,
-      "change": 10.5,
-      "change_pct": 5.92,
-      "volume": "814",
-      "quote_time": "11:57:48",
-      "trade_date": "20261224"
-    }
-  ]
+  "quotes": []
 }
