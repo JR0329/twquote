@@ -1,11 +1,13 @@
 {
-  "queried_at": "2026-12-25T08:55:15.134504+08:00",
-  "queried_at_tw": "2026-12-25 08:55:15",
+  "queried_at": "2026-12-25T09:00:21.945856+08:00",
+  "queried_at_tw": "2026-12-25 09:00:21",
   "source": "TWSE MIS realtime endpoint",
   "script_version": 3,
   "requested": 28,
-  "count": 28,
-  "missing": [],
+  "count": 27,
+  "missing": [
+    "6715"
+  ],
   "quotes": [
     {
       "code": "2330",
@@ -229,21 +231,6 @@
       "change": -0.3,
       "change_pct": -0.39,
       "volume": "442",
-      "quote_time": "13:30:00",
-      "trade_date": "20261224"
-    },
-    {
-      "code": "6715",
-      "name": "嘉基",
-      "price": 186.0,
-      "price_source": "trade",
-      "prev_close": 177.5,
-      "open": 177.5,
-      "high": 190.0,
-      "low": 175.5,
-      "change": 8.5,
-      "change_pct": 4.79,
-      "volume": "1133",
       "quote_time": "13:30:00",
       "trade_date": "20261224"
     },
