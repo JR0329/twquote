@@ -1,10 +1,10 @@
 {
-  "queried_at": "2026-12-31T10:27:11.398245+08:00",
-  "queried_at_tw": "2026-12-31 10:27:11",
+  "queried_at": "2026-12-31T10:32:57.238520+08:00",
+  "queried_at_tw": "2026-12-31 10:32:57",
   "source": "TWSE MIS realtime endpoint",
   "script_version": 3,
   "requested": 28,
-  "count": 4,
+  "count": 3,
   "missing": [
     "2330",
     "0050",
@@ -21,6 +21,7 @@
     "1597",
     "2365",
     "2375",
+    "6715",
     "6788",
     "6182",
     "6173",
@@ -33,33 +34,18 @@
   ],
   "quotes": [
     {
-      "code": "6715",
-      "name": "嘉基",
-      "price": 174.0,
-      "price_source": "bid_ask_mid",
-      "prev_close": 178.0,
-      "open": 177.0,
-      "high": 181.0,
-      "low": 171.5,
-      "change": -4.0,
-      "change_pct": -2.25,
-      "volume": "244",
-      "quote_time": "10:26:02",
-      "trade_date": "20261231"
-    },
-    {
       "code": "3443",
       "name": "創意",
-      "price": 6895.0,
+      "price": 6880.0,
       "price_source": "bid_ask_mid",
       "prev_close": 6855.0,
       "open": 6800.0,
       "high": 6920.0,
       "low": 6695.0,
-      "change": 40.0,
-      "change_pct": 0.58,
-      "volume": "694",
-      "quote_time": "10:25:56",
+      "change": 25.0,
+      "change_pct": 0.36,
+      "volume": "699",
+      "quote_time": "10:31:55",
       "trade_date": "20261231"
     },
     {
@@ -73,8 +59,8 @@
       "low": 600.0,
       "change": 0.5,
       "change_pct": 0.08,
-      "volume": "16093",
-      "quote_time": "10:25:56",
+      "volume": "16484",
+      "quote_time": "10:32:01",
       "trade_date": "20261231"
     },
     {
@@ -88,8 +74,8 @@
       "low": 1585.0,
       "change": -37.5,
       "change_pct": -2.27,
-      "volume": "548",
-      "quote_time": "10:25:46",
+      "volume": "568",
+      "quote_time": "10:31:58",
       "trade_date": "20261231"
     }
   ]
